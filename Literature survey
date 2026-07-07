@@ -1,0 +1,39 @@
+# Literature Survey — Hybrid Optimization Techniques for WSN Clustering
+
+| Ref. | Author(s) / Year | Hybrid Optimization Method | Objective / Fitness Parameters | Key Outcome |
+|---|---|---|---|---|
+| 1 | Sahoo, 2021 | GA + PSO (GAPSO-H) | CH selection + sink mobility optimization | Better lifetime and energy balance |
+| 2 | Kaur et al., 2015 | PSO + GA (Hybrid PSO-GA LEACH) | Energy reduction in routing between sink and CHs | Improves remaining energy & stability |
+| 3 | Janakiraman, 2018 | ACO + ABC (HACO-ABC-CHS) | Optimal CH selection using bio-inspired search | Improves CH quality and reduces energy usage |
+| 4 | Sengathir et al., 2022 | Modified ABC + Firefly (HMABCFA) | Residual energy + distance-aware CH selection | Enhances energy efficiency and lifetime |
+| 5 | El Khediri et al., 2024 | ABC + ACO | CH selection + routing using hybrid metaheuristics | Better energy efficiency, higher lifetime |
+| 6 | Yadav et al., 2022 | Hybrid metaheuristic framework | Energy + distance + delay + QoS | Improves energy and QoS simultaneously |
+| 7 | Sharmin et al., 2023 | Hybrid PSO-ILEACH | CH selection optimization using PSO | Enhances energy balancing vs PSO-LEACH |
+| 8 | Alsuwat et al., 2025 | Q-learning + ABC (IQ-ABC) | Optimal CH selection with learning-enhanced ABC | Better exploration/exploitation, reduces energy |
+| 9 | Reddy et al., 2021 | Grey Wolf updated Whale Optimization | Security-aware CH selection (energy + trust) | Improves secure clustering and efficiency |
+
+## Research Gaps
+
+- Higher computation cost; centralized information sometimes required
+- Some methods mainly improve routing, with limited improvement to CH selection itself
+- Complexity increases significantly for large-scale WSN deployments
+- Sensitivity to parameter tuning across several metaheuristics
+- Computational overhead that depends heavily on network size
+- Performance varies with deployment pattern (random vs. grid, etc.)
+- Extra rounds/complexity needed for solution refinement
+- Learning-based methods add training/learning overhead
+- Security-aware variants add extra computation overhead
+
+## Optimization Techniques Reviewed
+
+1. **Energy-Based Optimization** — prefers nodes with higher residual energy as CHs to prevent early node failure.
+2. **Distance-Based Optimization** — minimizes intra-cluster (node-to-CH) and inter-cluster (CH-to-BS) distance to reduce transmission energy.
+3. **Probabilistic Optimization** — protocols such as LEACH rotate CH roles using probability functions for fair energy distribution.
+4. **Metaheuristic Optimization Algorithms** — Genetic Algorithm (GA), Particle Swarm Optimization (PSO), Ant Colony Optimization (ACO), Grey Wolf Optimization (GWO), Firefly Algorithm.
+
+## Problem Statements
+
+1. **Limited battery power** — existing clustering methods consume excess power during communication, causing early node failure.
+2. **Inefficient Cluster Head selection** — traditional protocols don't always choose the best CH, leading to uneven energy usage.
+3. **High communication overhead** — frequent transmissions between nodes, CHs, and the BS increase energy consumption.
+4. **Short network lifetime** — poor clustering strategies and unbalanced load distribution cause nodes to die quickly.
